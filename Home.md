@@ -18,3 +18,12 @@ Let's first look at the Json structure:
   }
 }
 ```
+> `name` must contain the name of your application, or the name of the game whose item id you want to provide
+
+> `author_name` must contain the name of the author
+
+> `version` must contain the version of the game for which the id is relevant
+
+> `web_site` should contain a link to your site, if not, then to your social network
+
+> `description` (optional), must contain a description, two languages `ru` and `en` are available, but you can expand them at will
