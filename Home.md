@@ -15,7 +15,8 @@ Let's first look at the JSON structure:
   {
     "ru": "Это ID для Майнкрафт", 
     "en": "This is IDs for Minecraft" 
-  }
+  },
+  "content" {...}
 }
 ```
 > `name` must contain the name of your application, or the name of the game whose item id you want to provide
@@ -27,3 +28,5 @@ Let's first look at the JSON structure:
 > `web_site` should contain a link to your site, if not, then to your social network
 
 > `description` (optional), must contain a description, two languages `ru` and `en` are available, but you can expand them at will
+
+> `content` this is an array with id data to display, more details in the next paragraph
