@@ -30,3 +30,7 @@ Let's first look at the JSON structure:
 > `description` (optional), must contain a description, two languages `ru` and `en` are available, but you can expand them at will
 
 > `content` this is an array with id data to display, more details in the next paragraph
+
+JSON file must be located in the assets folder, the name can be anything, but then do not forget to specify a new file name in the code, for example: `content.json`
+***
+### Content
