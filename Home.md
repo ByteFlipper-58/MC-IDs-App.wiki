@@ -16,4 +16,5 @@ Let's first look at the Json structure:
   {
     "ru": "Это ID для Майнкрафт", 
     "en": "This is IDs for Minecraft" 
-},```
+  }
+}'''
