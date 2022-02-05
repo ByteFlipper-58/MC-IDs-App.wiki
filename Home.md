@@ -6,8 +6,14 @@ The application does not yet have the ability to use your content, but you can c
 ### JSON file with data for displaying content
 Let's first look at the Json structure:
 
-`{"name": "Minecraft IDs", "author_name": "InfinityByte", 
-"version": "1.18", 
-"web_site": "vk.com/infinitybyte", 
-"description": 
-{"ru": "Это ID для Майнкрафт", "en": "This is IDs for Minecraft" },`
+```json5
+{
+  "name": "Minecraft IDs", 
+  "author_name": "InfinityByte", 
+  "version": "1.18", 
+  "web_site": "vk.com/infinitybyte", 
+  "description": 
+  {
+    "ru": "Это ID для Майнкрафт", 
+    "en": "This is IDs for Minecraft" 
+},```
