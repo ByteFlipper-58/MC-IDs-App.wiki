@@ -4,7 +4,7 @@ The application does not yet have the ability to use your content, but you can c
 
 ***
 ### JSON file with data for displaying content
-Let's first look at the Json structure:
+Let's first look at the JSON structure:
 ```json5
 {
   "name": "Minecraft IDs", 
