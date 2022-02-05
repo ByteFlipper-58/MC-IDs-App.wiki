@@ -5,7 +5,6 @@ The application does not yet have the ability to use your content, but you can c
 ***
 ### JSON file with data for displaying content
 Let's first look at the Json structure:
-
 ```json5
 {
   "name": "Minecraft IDs", 
@@ -17,4 +16,5 @@ Let's first look at the Json structure:
     "ru": "Это ID для Майнкрафт", 
     "en": "This is IDs for Minecraft" 
   }
-}'''
+}
+```
