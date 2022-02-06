@@ -29,8 +29,36 @@ Let's first look at the JSON structure:
 
 > `description` (optional), must contain a description, two languages `ru` and `en` are available, but you can expand them at will
 
-> `content` this is an array with id data to display, more details in the next paragraph
+> `content` is an object that contains arrays with data to display, more details in the next paragraph
 
 JSON file must be located in the assets folder, the name can be anything, but then do not forget to specify a new file name in the code, for example: `content.json`
 ***
 ### Content
+As I said, `content` is an object that contains arrays with data to display, let's look at its structure:
+```json5
+...
+"content": {
+    "items": [
+      {
+        "item_image": "items/apple.png",
+        "item_name": {
+          "ru": "Яблоко",
+          "en": "Apple"
+        },
+        "item_string_id": "minecraft:apple",
+        "item_number_id": "1"
+      },
+      {...}
+    ]
+...
+```
+> `items` this is an array with objects describing the item id
+
+> `items_image` this is the image/icon for the id, it must contain the path to the image/icon, and the name of the image/icon with the format, for example: `items/apple.png`
+keep in mind all images and icons should be in the `images` folder, in the `assets` directory
+
+> `item_name` this is an object containing the localized name of the `item`, currently localization is available for `ru` and `en`, but you can expand them at will
+
+> `item_string_id` must contain the string id of the item
+
+> `item_number_id` must contain a numeric item id
