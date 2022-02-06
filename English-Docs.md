@@ -62,3 +62,5 @@ keep in mind all images and icons should be in the `images` folder, in the `asse
 > `item_string_id` must contain the string id of the item
 
 > `item_number_id` must contain a numeric item id
+
+***
